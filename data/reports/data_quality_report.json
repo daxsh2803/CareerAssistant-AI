@@ -1,0 +1,10 @@
+{
+  "input": 180,
+  "valid": 180,
+  "duplicates": 0,
+  "near_duplicates": 0,
+  "rejected": [],
+  "provenance": {
+    "synthetic": 180
+  }
+}

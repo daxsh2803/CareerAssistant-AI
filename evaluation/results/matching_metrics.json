@@ -1,0 +1,24 @@
+{
+  "keyword": {
+    "profiles": 10,
+    "metrics": {
+      "precision@5": 1.0,
+      "precision@10": 0.84,
+      "recall@10": 0.622222,
+      "mrr": 1.0,
+      "ndcg@10": 0.958472
+    },
+    "labels": "Author-defined role-title/domain relevance heuristic, not human-annotated or derived from match scores",
+    "dataset": "synthetic scenarios only",
+    "mode": "keyword",
+    "reranked": true
+  },
+  "semantic": {
+    "status": "not executed",
+    "reason": "Semantic index missing or stale. Run python -m scripts.build_index first."
+  },
+  "hybrid": {
+    "status": "not executed",
+    "reason": "Semantic index missing or stale. Run python -m scripts.build_index first."
+  }
+}

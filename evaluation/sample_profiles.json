@@ -1,0 +1,323 @@
+[
+  {
+    "id": "data",
+    "full_name": "Data Sample Student",
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Pandas"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institution": "Fictional Institute",
+        "year": "Second year"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "Data Analyst coursework",
+        "technologies": [
+          "Python",
+          "SQL"
+        ]
+      }
+    ],
+    "preferences": {
+      "domains": [
+        "Data Analytics"
+      ]
+    },
+    "query": "Data Analyst internship Python SQL Excel Pandas"
+  },
+  {
+    "id": "ml",
+    "full_name": "Ml Sample Student",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "scikit-learn",
+      "PyTorch"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institution": "Fictional Institute",
+        "year": "Second year"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "ML Engineer coursework",
+        "technologies": [
+          "Python",
+          "Machine Learning"
+        ]
+      }
+    ],
+    "preferences": {
+      "domains": [
+        "Machine Learning"
+      ]
+    },
+    "query": "ML Engineer internship Python Machine Learning scikit-learn PyTorch"
+  },
+  {
+    "id": "frontend",
+    "full_name": "Frontend Sample Student",
+    "skills": [
+      "React",
+      "JavaScript",
+      "CSS",
+      "Git"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institution": "Fictional Institute",
+        "year": "Second year"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "React Developer coursework",
+        "technologies": [
+          "React",
+          "JavaScript"
+        ]
+      }
+    ],
+    "preferences": {
+      "domains": [
+        "Frontend"
+      ]
+    },
+    "query": "React Developer internship React JavaScript CSS Git"
+  },
+  {
+    "id": "backend",
+    "full_name": "Backend Sample Student",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institution": "Fictional Institute",
+        "year": "Second year"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "Python API Developer coursework",
+        "technologies": [
+          "Python",
+          "FastAPI"
+        ]
+      }
+    ],
+    "preferences": {
+      "domains": [
+        "Backend"
+      ]
+    },
+    "query": "Python API Developer internship Python FastAPI SQL PostgreSQL"
+  },
+  {
+    "id": "fullstack",
+    "full_name": "Fullstack Sample Student",
+    "skills": [
+      "React",
+      "Node.js",
+      "SQL",
+      "TypeScript"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institution": "Fictional Institute",
+        "year": "Second year"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "Full Stack Developer coursework",
+        "technologies": [
+          "React",
+          "Node.js"
+        ]
+      }
+    ],
+    "preferences": {
+      "domains": [
+        "Full Stack"
+      ]
+    },
+    "query": "Full Stack Developer internship React Node.js SQL TypeScript"
+  },
+  {
+    "id": "security",
+    "full_name": "Security Sample Student",
+    "skills": [
+      "Networking",
+      "Linux",
+      "Security Monitoring",
+      "Wireshark"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institution": "Fictional Institute",
+        "year": "Second year"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "Security Analyst coursework",
+        "technologies": [
+          "Networking",
+          "Linux"
+        ]
+      }
+    ],
+    "preferences": {
+      "domains": [
+        "Cybersecurity"
+      ]
+    },
+    "query": "Security Analyst internship Networking Linux Security Monitoring Wireshark"
+  },
+  {
+    "id": "cloud",
+    "full_name": "Cloud Sample Student",
+    "skills": [
+      "Linux",
+      "AWS",
+      "Networking",
+      "Docker"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institution": "Fictional Institute",
+        "year": "Second year"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "Cloud Engineer coursework",
+        "technologies": [
+          "Linux",
+          "AWS"
+        ]
+      }
+    ],
+    "preferences": {
+      "domains": [
+        "Cloud"
+      ]
+    },
+    "query": "Cloud Engineer internship Linux AWS Networking Docker"
+  },
+  {
+    "id": "business",
+    "full_name": "Business Sample Student",
+    "skills": [
+      "Excel",
+      "SQL",
+      "Business Analysis",
+      "Power BI"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institution": "Fictional Institute",
+        "year": "Second year"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "Business Analyst coursework",
+        "technologies": [
+          "Excel",
+          "SQL"
+        ]
+      }
+    ],
+    "preferences": {
+      "domains": [
+        "Business Analytics"
+      ]
+    },
+    "query": "Business Analyst internship Excel SQL Business Analysis Power BI"
+  },
+  {
+    "id": "genai",
+    "full_name": "Genai Sample Student",
+    "skills": [
+      "Python",
+      "Embeddings",
+      "RAG",
+      "FastAPI"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institution": "Fictional Institute",
+        "year": "Second year"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "RAG Engineer coursework",
+        "technologies": [
+          "Python",
+          "Embeddings"
+        ]
+      }
+    ],
+    "preferences": {
+      "domains": [
+        "Generative AI"
+      ]
+    },
+    "query": "RAG Engineer internship Python Embeddings RAG FastAPI"
+  },
+  {
+    "id": "beginner",
+    "full_name": "Beginner Sample Student",
+    "skills": [
+      "Programming",
+      "Git",
+      "Problem Solving"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institution": "Fictional Institute",
+        "year": "Second year"
+      }
+    ],
+    "experience": [],
+    "projects": [],
+    "preferences": {
+      "domains": [
+        "Software"
+      ]
+    },
+    "query": "Junior Software Developer internship Programming Git Problem Solving"
+  }
+]

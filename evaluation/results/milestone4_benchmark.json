@@ -1,0 +1,37 @@
+{
+  "jobs": 180,
+  "chunks": 540,
+  "keyword_queries": 30,
+  "median_ms": 7.578,
+  "p95_ms": 10.467,
+  "peak_traced_query_bytes": 97308,
+  "retrieval": {
+    "profiles": 10,
+    "metrics": {
+      "precision@5": 1.0,
+      "precision@10": 0.84,
+      "recall@10": 0.622222,
+      "mrr": 1.0,
+      "ndcg@10": 0.958472
+    },
+    "labels": "Author-defined role-title/domain relevance heuristic, not human-annotated or derived from match scores",
+    "dataset": "synthetic scenarios only",
+    "mode": "keyword",
+    "reranked": false
+  },
+  "matching": {
+    "profiles": 10,
+    "metrics": {
+      "precision@5": 1.0,
+      "precision@10": 0.84,
+      "recall@10": 0.622222,
+      "mrr": 1.0,
+      "ndcg@10": 0.958472
+    },
+    "labels": "Author-defined role-title/domain relevance heuristic, not human-annotated or derived from match scores",
+    "dataset": "synthetic scenarios only",
+    "mode": "keyword",
+    "reranked": true
+  },
+  "limits": "Warm in-process keyword retrieval under tracemalloc; not HTTP, semantic, Groq, or load test. Labels are synthetic heuristics."
+}
