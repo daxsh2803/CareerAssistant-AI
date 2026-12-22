@@ -16,7 +16,7 @@ storage/
 !data/processed/*.csv
 !data/reports/
 !data/reports/*.json
-data/careerpilot.db*
+data/careerassistant.db*
 data/raw/historical_review_queue.json
 .env.*
 !.env.example

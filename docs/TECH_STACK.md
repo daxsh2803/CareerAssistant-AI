@@ -1,4 +1,4 @@
-# CareerPilot AI — Technology stack
+# CareerAssistant-AI — Technology stack
 
 | Layer | Technology | Rationale / status |
 |---|---|---|

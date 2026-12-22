@@ -129,7 +129,7 @@ export default function CareerStudio({
                 setHistory(h => [
                     ...h,
                     { role: 'You', text: prompt },
-                    { role: 'CareerPilot', ...v }
+                    { role: 'CareerAssistant-AI', ...v }
                 ]);
                 setMessage('');
             } else {

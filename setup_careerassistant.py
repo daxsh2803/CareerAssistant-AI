@@ -24,7 +24,7 @@ data/
 import sqlite3
 from pathlib import Path
 
-DB = Path(__file__).resolve().parent / "data" / "careerpilot.db"
+DB = Path(__file__).resolve().parent / "data" / "careerassistant.db"
 
 def connect():
     DB.parent.mkdir(parents=True, exist_ok=True)
@@ -205,9 +205,9 @@ from database import (create_tables, create_candidate, candidates, candidate,
 from resume_parser import extract_text, store_file
 from llm_extractor import extract_profile, MODEL
 
-st.set_page_config(page_title='CareerPilot', page_icon='🎓', layout='wide')
+st.set_page_config(page_title='CareerAssistant-AI', page_icon='🎓', layout='wide')
 create_tables()
-st.title('🎓 CareerPilot')
+st.title('🎓 CareerAssistant-AI')
 st.caption('Infosys Virtual Internship • Milestone 1: Foundation & Candidate Understanding')
 page = st.sidebar.radio('Navigation', ['Dashboard','Create Profile','View / Edit Profiles',
                                        'Upload Resume','AI Resume Extraction','Architecture & Research'])
@@ -410,7 +410,7 @@ status tracking. M1 implements the candidate understanding foundation only.
 A RAG system ingests trusted job descriptions, cleans and chunks documents,
 creates embeddings, stores them in a vector database, retrieves relevant chunks
 for a user query, and supplies those chunks with provenance to an LLM.
-For CareerPilot, job requirements retrieved from the knowledge base would inform
+For CareerAssistant-AI, job requirements retrieved from the knowledge base would inform
 matching and skill-gap agents. RAG can improve grounding but does not guarantee
 correctness. Future stack: ChromaDB, embedding model, retrieval filters, citations.
 
@@ -467,7 +467,7 @@ Model availability, quotas, latency, and extraction accuracy vary.
 
 The model and free-tier availability may change. Do not publish secrets or real resumes.
 ''',
-'README.md': '''# CareerPilot — Infosys Virtual Internship Milestone 1
+'README.md': '''# CareerAssistant-AI — Infosys Virtual Internship Milestone 1
 
 A student profile and AI-powered resume understanding prototype.
 
@@ -604,6 +604,6 @@ for name, contents in FILES.items():
     path = ROOT / name
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(dedent(contents).lstrip(), encoding='utf-8')
-print(f'CareerPilot created: {len(FILES)} files in {ROOT}')
+print(f'CareerAssistant-AI created: {len(FILES)} files in {ROOT}')
 print('NEXT: py -m pip install -r requirements.txt')
 print('THEN: py -m streamlit run app.py')

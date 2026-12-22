@@ -1,8 +1,8 @@
-# CareerPilot AI — Final project report
+# CareerAssistant-AI — Final project report
 Infosys Springboard virtual internship | Milestones 1–4
 
 ## 1. Introduction and problem statement
-Students must search fragmented internship listings, assess their qualifications, prepare applications and manage deadlines. CareerPilot consolidates these tasks into a profile-aware local career workspace. It is decision support, not a hiring predictor or automated application service.
+Students must search fragmented internship listings, assess their qualifications, prepare applications and manage deadlines. CareerAssistant-AI consolidates these tasks into a profile-aware local career workspace. It is decision support, not a hiring predictor or automated application service.
 
 ## 2. Objectives
 Extract structured resume evidence with student review; retrieve relevant opportunities; calculate explainable compatibility; identify skill gaps; prepare grounded application materials and interviews; provide contextual guidance; track applications and deadlines; validate and document the workflow.
@@ -65,7 +65,7 @@ Run `python -m pytest -q` in the configured environment. The M4 integration test
 Synthetic dataset; no verified vacancies. Free-text qualifications and experience require manual review; no independent semantic evaluation or human-labeled relevance study yet. Prompts cannot guarantee factual prose. No authentication or production security review, no external notifications, no long-term conversation UI restoration, no application material version history. Future work: collect licensed verified postings, independent annotation, compare embedding models and retrieval thresholds, token/latency monitoring, browser automation, load testing, notification scheduling, authentication and export to PDF/DOCX.
 
 ## 12. Conclusion
-CareerPilot integrates the career preparation workflow in one local application. The M4 tracker and mocked-provider backend regression suite are implemented and verified. Full live end-to-end validation and optimization evidence must be completed locally before declaring all milestone requirements satisfied.
+CareerAssistant-AI integrates the career preparation workflow in one local application. The M4 tracker and mocked-provider backend regression suite are implemented and verified. Full live end-to-end validation and optimization evidence must be completed locally before declaring all milestone requirements satisfied.
 
 ### Refined interview and bookmark workflows
 Interactive practice generates five role-specific questions, stores sessions in SQLite, and grades each submitted answer with accuracy (40), relevance (25), depth (20), and clarity (15). Backend validates score ranges and calculates totals and averages. The UI shows strengths, improvement advice and example answers after submission. AI scores are advisory and live grading calibration remains unverified. Bookmark state is stored separately from application status; unsaving a simple saved record removes it, whereas unsaving a progressed or enriched record preserves its tracker data.

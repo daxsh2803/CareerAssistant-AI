@@ -1,4 +1,4 @@
-# CareerPilot — Infosys Virtual Internship Milestone 1
+# CareerAssistant-AI — Infosys Virtual Internship Milestone 1
 
 A student profile and AI-powered resume understanding prototype.
 

@@ -1,7 +1,7 @@
 [
   {
     "job_title": "Data Analyst Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply Python, SQL, Excel to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -28,7 +28,7 @@
   },
   {
     "job_title": "Data Analyst Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply Python, SQL, Excel to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -55,7 +55,7 @@
   },
   {
     "job_title": "Data Analyst Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply Python, SQL, Excel to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -82,7 +82,7 @@
   },
   {
     "job_title": "Data Analyst Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply Python, SQL, Excel to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -109,7 +109,7 @@
   },
   {
     "job_title": "Data Analyst Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply Python, SQL, Excel to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -136,7 +136,7 @@
   },
   {
     "job_title": "Data Analyst Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply Python, SQL, Excel to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -163,7 +163,7 @@
   },
   {
     "job_title": "BI Analyst Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply SQL, Power BI, Excel to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -190,7 +190,7 @@
   },
   {
     "job_title": "BI Analyst Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply SQL, Power BI, Excel to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -217,7 +217,7 @@
   },
   {
     "job_title": "BI Analyst Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply SQL, Power BI, Excel to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -244,7 +244,7 @@
   },
   {
     "job_title": "BI Analyst Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply SQL, Power BI, Excel to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -271,7 +271,7 @@
   },
   {
     "job_title": "BI Analyst Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply SQL, Power BI, Excel to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -298,7 +298,7 @@
   },
   {
     "job_title": "BI Analyst Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply SQL, Power BI, Excel to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -325,7 +325,7 @@
   },
   {
     "job_title": "Reporting Analyst Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, SQL, Statistics to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -352,7 +352,7 @@
   },
   {
     "job_title": "Reporting Analyst Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, SQL, Statistics to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -379,7 +379,7 @@
   },
   {
     "job_title": "Reporting Analyst Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, SQL, Statistics to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -406,7 +406,7 @@
   },
   {
     "job_title": "Reporting Analyst Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, SQL, Statistics to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -433,7 +433,7 @@
   },
   {
     "job_title": "Reporting Analyst Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, SQL, Statistics to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -460,7 +460,7 @@
   },
   {
     "job_title": "Reporting Analyst Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Data Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, SQL, Statistics to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -487,7 +487,7 @@
   },
   {
     "job_title": "ML Engineer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, Machine Learning, scikit-learn to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -514,7 +514,7 @@
   },
   {
     "job_title": "ML Engineer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, Machine Learning, scikit-learn to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -541,7 +541,7 @@
   },
   {
     "job_title": "ML Engineer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, Machine Learning, scikit-learn to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -568,7 +568,7 @@
   },
   {
     "job_title": "ML Engineer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, Machine Learning, scikit-learn to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -595,7 +595,7 @@
   },
   {
     "job_title": "ML Engineer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, Machine Learning, scikit-learn to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -622,7 +622,7 @@
   },
   {
     "job_title": "ML Engineer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, Machine Learning, scikit-learn to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -649,7 +649,7 @@
   },
   {
     "job_title": "Computer Vision Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, OpenCV, Deep Learning to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -676,7 +676,7 @@
   },
   {
     "job_title": "Computer Vision Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, OpenCV, Deep Learning to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -703,7 +703,7 @@
   },
   {
     "job_title": "Computer Vision Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, OpenCV, Deep Learning to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -730,7 +730,7 @@
   },
   {
     "job_title": "Computer Vision Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, OpenCV, Deep Learning to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -757,7 +757,7 @@
   },
   {
     "job_title": "Computer Vision Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, OpenCV, Deep Learning to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -784,7 +784,7 @@
   },
   {
     "job_title": "Computer Vision Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, OpenCV, Deep Learning to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -811,7 +811,7 @@
   },
   {
     "job_title": "NLP Engineer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, Natural Language Processing, Machine Learning to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -838,7 +838,7 @@
   },
   {
     "job_title": "NLP Engineer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, Natural Language Processing, Machine Learning to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -865,7 +865,7 @@
   },
   {
     "job_title": "NLP Engineer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, Natural Language Processing, Machine Learning to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -892,7 +892,7 @@
   },
   {
     "job_title": "NLP Engineer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, Natural Language Processing, Machine Learning to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -919,7 +919,7 @@
   },
   {
     "job_title": "NLP Engineer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, Natural Language Processing, Machine Learning to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -946,7 +946,7 @@
   },
   {
     "job_title": "NLP Engineer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Machine Learning",
     "job_description": "Synthetic learning assignment: apply Python, Natural Language Processing, Machine Learning to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -973,7 +973,7 @@
   },
   {
     "job_title": "RAG Engineer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, Embeddings, RAG to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -1000,7 +1000,7 @@
   },
   {
     "job_title": "RAG Engineer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, Embeddings, RAG to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -1027,7 +1027,7 @@
   },
   {
     "job_title": "RAG Engineer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, Embeddings, RAG to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -1054,7 +1054,7 @@
   },
   {
     "job_title": "RAG Engineer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, Embeddings, RAG to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -1081,7 +1081,7 @@
   },
   {
     "job_title": "RAG Engineer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, Embeddings, RAG to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -1108,7 +1108,7 @@
   },
   {
     "job_title": "RAG Engineer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, Embeddings, RAG to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -1135,7 +1135,7 @@
   },
   {
     "job_title": "LLM Evaluation Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, Statistics, LLM Evaluation to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -1162,7 +1162,7 @@
   },
   {
     "job_title": "LLM Evaluation Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, Statistics, LLM Evaluation to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -1189,7 +1189,7 @@
   },
   {
     "job_title": "LLM Evaluation Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, Statistics, LLM Evaluation to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -1216,7 +1216,7 @@
   },
   {
     "job_title": "LLM Evaluation Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, Statistics, LLM Evaluation to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -1243,7 +1243,7 @@
   },
   {
     "job_title": "LLM Evaluation Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, Statistics, LLM Evaluation to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -1270,7 +1270,7 @@
   },
   {
     "job_title": "LLM Evaluation Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, Statistics, LLM Evaluation to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -1297,7 +1297,7 @@
   },
   {
     "job_title": "AI Automation Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, REST API, Workflow Automation to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -1324,7 +1324,7 @@
   },
   {
     "job_title": "AI Automation Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, REST API, Workflow Automation to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -1351,7 +1351,7 @@
   },
   {
     "job_title": "AI Automation Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, REST API, Workflow Automation to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -1378,7 +1378,7 @@
   },
   {
     "job_title": "AI Automation Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, REST API, Workflow Automation to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -1405,7 +1405,7 @@
   },
   {
     "job_title": "AI Automation Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, REST API, Workflow Automation to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -1432,7 +1432,7 @@
   },
   {
     "job_title": "AI Automation Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Generative AI",
     "job_description": "Synthetic learning assignment: apply Python, REST API, Workflow Automation to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -1459,7 +1459,7 @@
   },
   {
     "job_title": "React Developer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply React, JavaScript, CSS to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -1486,7 +1486,7 @@
   },
   {
     "job_title": "React Developer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply React, JavaScript, CSS to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -1513,7 +1513,7 @@
   },
   {
     "job_title": "React Developer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply React, JavaScript, CSS to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -1540,7 +1540,7 @@
   },
   {
     "job_title": "React Developer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply React, JavaScript, CSS to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -1567,7 +1567,7 @@
   },
   {
     "job_title": "React Developer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply React, JavaScript, CSS to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -1594,7 +1594,7 @@
   },
   {
     "job_title": "React Developer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply React, JavaScript, CSS to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -1621,7 +1621,7 @@
   },
   {
     "job_title": "UI Engineer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply HTML, CSS, JavaScript to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -1648,7 +1648,7 @@
   },
   {
     "job_title": "UI Engineer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply HTML, CSS, JavaScript to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -1675,7 +1675,7 @@
   },
   {
     "job_title": "UI Engineer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply HTML, CSS, JavaScript to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -1702,7 +1702,7 @@
   },
   {
     "job_title": "UI Engineer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply HTML, CSS, JavaScript to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -1729,7 +1729,7 @@
   },
   {
     "job_title": "UI Engineer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply HTML, CSS, JavaScript to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -1756,7 +1756,7 @@
   },
   {
     "job_title": "UI Engineer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply HTML, CSS, JavaScript to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -1783,7 +1783,7 @@
   },
   {
     "job_title": "TypeScript Developer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply React, TypeScript, Git to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -1810,7 +1810,7 @@
   },
   {
     "job_title": "TypeScript Developer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply React, TypeScript, Git to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -1837,7 +1837,7 @@
   },
   {
     "job_title": "TypeScript Developer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply React, TypeScript, Git to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -1864,7 +1864,7 @@
   },
   {
     "job_title": "TypeScript Developer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply React, TypeScript, Git to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -1891,7 +1891,7 @@
   },
   {
     "job_title": "TypeScript Developer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply React, TypeScript, Git to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -1918,7 +1918,7 @@
   },
   {
     "job_title": "TypeScript Developer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Frontend",
     "job_description": "Synthetic learning assignment: apply React, TypeScript, Git to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -1945,7 +1945,7 @@
   },
   {
     "job_title": "Python API Developer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Python, FastAPI, SQL to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -1972,7 +1972,7 @@
   },
   {
     "job_title": "Python API Developer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Python, FastAPI, SQL to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -1999,7 +1999,7 @@
   },
   {
     "job_title": "Python API Developer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Python, FastAPI, SQL to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -2026,7 +2026,7 @@
   },
   {
     "job_title": "Python API Developer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Python, FastAPI, SQL to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -2053,7 +2053,7 @@
   },
   {
     "job_title": "Python API Developer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Python, FastAPI, SQL to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -2080,7 +2080,7 @@
   },
   {
     "job_title": "Python API Developer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Python, FastAPI, SQL to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -2107,7 +2107,7 @@
   },
   {
     "job_title": "Java Developer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Java, Spring Boot, SQL to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -2134,7 +2134,7 @@
   },
   {
     "job_title": "Java Developer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Java, Spring Boot, SQL to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -2161,7 +2161,7 @@
   },
   {
     "job_title": "Java Developer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Java, Spring Boot, SQL to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -2188,7 +2188,7 @@
   },
   {
     "job_title": "Java Developer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Java, Spring Boot, SQL to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -2215,7 +2215,7 @@
   },
   {
     "job_title": "Java Developer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Java, Spring Boot, SQL to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -2242,7 +2242,7 @@
   },
   {
     "job_title": "Java Developer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Java, Spring Boot, SQL to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -2269,7 +2269,7 @@
   },
   {
     "job_title": "Node Developer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Node.js, JavaScript, REST API to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -2296,7 +2296,7 @@
   },
   {
     "job_title": "Node Developer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Node.js, JavaScript, REST API to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -2323,7 +2323,7 @@
   },
   {
     "job_title": "Node Developer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Node.js, JavaScript, REST API to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -2350,7 +2350,7 @@
   },
   {
     "job_title": "Node Developer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Node.js, JavaScript, REST API to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -2377,7 +2377,7 @@
   },
   {
     "job_title": "Node Developer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Node.js, JavaScript, REST API to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -2404,7 +2404,7 @@
   },
   {
     "job_title": "Node Developer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Backend",
     "job_description": "Synthetic learning assignment: apply Node.js, JavaScript, REST API to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -2431,7 +2431,7 @@
   },
   {
     "job_title": "Full Stack Developer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Full Stack",
     "job_description": "Synthetic learning assignment: apply React, Node.js, SQL to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -2458,7 +2458,7 @@
   },
   {
     "job_title": "Full Stack Developer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Full Stack",
     "job_description": "Synthetic learning assignment: apply React, Node.js, SQL to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -2485,7 +2485,7 @@
   },
   {
     "job_title": "Full Stack Developer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Full Stack",
     "job_description": "Synthetic learning assignment: apply React, Node.js, SQL to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -2512,7 +2512,7 @@
   },
   {
     "job_title": "Full Stack Developer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Full Stack",
     "job_description": "Synthetic learning assignment: apply React, Node.js, SQL to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -2539,7 +2539,7 @@
   },
   {
     "job_title": "Full Stack Developer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Full Stack",
     "job_description": "Synthetic learning assignment: apply React, Node.js, SQL to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -2566,7 +2566,7 @@
   },
   {
     "job_title": "Full Stack Developer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Full Stack",
     "job_description": "Synthetic learning assignment: apply React, Node.js, SQL to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -2593,7 +2593,7 @@
   },
   {
     "job_title": "Django Developer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Full Stack",
     "job_description": "Synthetic learning assignment: apply Python, Django, HTML to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -2620,7 +2620,7 @@
   },
   {
     "job_title": "Django Developer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Full Stack",
     "job_description": "Synthetic learning assignment: apply Python, Django, HTML to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -2647,7 +2647,7 @@
   },
   {
     "job_title": "Django Developer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Full Stack",
     "job_description": "Synthetic learning assignment: apply Python, Django, HTML to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -2674,7 +2674,7 @@
   },
   {
     "job_title": "Django Developer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Full Stack",
     "job_description": "Synthetic learning assignment: apply Python, Django, HTML to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -2701,7 +2701,7 @@
   },
   {
     "job_title": "Django Developer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Full Stack",
     "job_description": "Synthetic learning assignment: apply Python, Django, HTML to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -2728,7 +2728,7 @@
   },
   {
     "job_title": "Django Developer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Full Stack",
     "job_description": "Synthetic learning assignment: apply Python, Django, HTML to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -2755,7 +2755,7 @@
   },
   {
     "job_title": "Security Analyst Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Cybersecurity",
     "job_description": "Synthetic learning assignment: apply Networking, Linux, Security Monitoring to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -2782,7 +2782,7 @@
   },
   {
     "job_title": "Security Analyst Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Cybersecurity",
     "job_description": "Synthetic learning assignment: apply Networking, Linux, Security Monitoring to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -2809,7 +2809,7 @@
   },
   {
     "job_title": "Security Analyst Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Cybersecurity",
     "job_description": "Synthetic learning assignment: apply Networking, Linux, Security Monitoring to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -2836,7 +2836,7 @@
   },
   {
     "job_title": "Security Analyst Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Cybersecurity",
     "job_description": "Synthetic learning assignment: apply Networking, Linux, Security Monitoring to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -2863,7 +2863,7 @@
   },
   {
     "job_title": "Security Analyst Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Cybersecurity",
     "job_description": "Synthetic learning assignment: apply Networking, Linux, Security Monitoring to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -2890,7 +2890,7 @@
   },
   {
     "job_title": "Security Analyst Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Cybersecurity",
     "job_description": "Synthetic learning assignment: apply Networking, Linux, Security Monitoring to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -2917,7 +2917,7 @@
   },
   {
     "job_title": "Application Security Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Cybersecurity",
     "job_description": "Synthetic learning assignment: apply OWASP, HTTP, Python to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -2944,7 +2944,7 @@
   },
   {
     "job_title": "Application Security Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Cybersecurity",
     "job_description": "Synthetic learning assignment: apply OWASP, HTTP, Python to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -2971,7 +2971,7 @@
   },
   {
     "job_title": "Application Security Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Cybersecurity",
     "job_description": "Synthetic learning assignment: apply OWASP, HTTP, Python to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -2998,7 +2998,7 @@
   },
   {
     "job_title": "Application Security Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Cybersecurity",
     "job_description": "Synthetic learning assignment: apply OWASP, HTTP, Python to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -3025,7 +3025,7 @@
   },
   {
     "job_title": "Application Security Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Cybersecurity",
     "job_description": "Synthetic learning assignment: apply OWASP, HTTP, Python to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -3052,7 +3052,7 @@
   },
   {
     "job_title": "Application Security Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Cybersecurity",
     "job_description": "Synthetic learning assignment: apply OWASP, HTTP, Python to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -3079,7 +3079,7 @@
   },
   {
     "job_title": "Cloud Engineer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Cloud",
     "job_description": "Synthetic learning assignment: apply Linux, AWS, Networking to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -3106,7 +3106,7 @@
   },
   {
     "job_title": "Cloud Engineer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Cloud",
     "job_description": "Synthetic learning assignment: apply Linux, AWS, Networking to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -3133,7 +3133,7 @@
   },
   {
     "job_title": "Cloud Engineer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Cloud",
     "job_description": "Synthetic learning assignment: apply Linux, AWS, Networking to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -3160,7 +3160,7 @@
   },
   {
     "job_title": "Cloud Engineer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Cloud",
     "job_description": "Synthetic learning assignment: apply Linux, AWS, Networking to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -3187,7 +3187,7 @@
   },
   {
     "job_title": "Cloud Engineer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Cloud",
     "job_description": "Synthetic learning assignment: apply Linux, AWS, Networking to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -3214,7 +3214,7 @@
   },
   {
     "job_title": "Cloud Engineer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Cloud",
     "job_description": "Synthetic learning assignment: apply Linux, AWS, Networking to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -3241,7 +3241,7 @@
   },
   {
     "job_title": "DevOps Engineer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Cloud",
     "job_description": "Synthetic learning assignment: apply Docker, Linux, Git to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -3268,7 +3268,7 @@
   },
   {
     "job_title": "DevOps Engineer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Cloud",
     "job_description": "Synthetic learning assignment: apply Docker, Linux, Git to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -3295,7 +3295,7 @@
   },
   {
     "job_title": "DevOps Engineer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Cloud",
     "job_description": "Synthetic learning assignment: apply Docker, Linux, Git to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -3322,7 +3322,7 @@
   },
   {
     "job_title": "DevOps Engineer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Cloud",
     "job_description": "Synthetic learning assignment: apply Docker, Linux, Git to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -3349,7 +3349,7 @@
   },
   {
     "job_title": "DevOps Engineer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Cloud",
     "job_description": "Synthetic learning assignment: apply Docker, Linux, Git to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -3376,7 +3376,7 @@
   },
   {
     "job_title": "DevOps Engineer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Cloud",
     "job_description": "Synthetic learning assignment: apply Docker, Linux, Git to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -3403,7 +3403,7 @@
   },
   {
     "job_title": "ETL Developer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Data Engineering",
     "job_description": "Synthetic learning assignment: apply Python, SQL, ETL to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -3430,7 +3430,7 @@
   },
   {
     "job_title": "ETL Developer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Data Engineering",
     "job_description": "Synthetic learning assignment: apply Python, SQL, ETL to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -3457,7 +3457,7 @@
   },
   {
     "job_title": "ETL Developer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Data Engineering",
     "job_description": "Synthetic learning assignment: apply Python, SQL, ETL to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -3484,7 +3484,7 @@
   },
   {
     "job_title": "ETL Developer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Data Engineering",
     "job_description": "Synthetic learning assignment: apply Python, SQL, ETL to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -3511,7 +3511,7 @@
   },
   {
     "job_title": "ETL Developer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Data Engineering",
     "job_description": "Synthetic learning assignment: apply Python, SQL, ETL to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -3538,7 +3538,7 @@
   },
   {
     "job_title": "ETL Developer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Data Engineering",
     "job_description": "Synthetic learning assignment: apply Python, SQL, ETL to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -3565,7 +3565,7 @@
   },
   {
     "job_title": "Database Developer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Data Engineering",
     "job_description": "Synthetic learning assignment: apply SQL, PostgreSQL, Data Modeling to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -3592,7 +3592,7 @@
   },
   {
     "job_title": "Database Developer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Data Engineering",
     "job_description": "Synthetic learning assignment: apply SQL, PostgreSQL, Data Modeling to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -3619,7 +3619,7 @@
   },
   {
     "job_title": "Database Developer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Data Engineering",
     "job_description": "Synthetic learning assignment: apply SQL, PostgreSQL, Data Modeling to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -3646,7 +3646,7 @@
   },
   {
     "job_title": "Database Developer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Data Engineering",
     "job_description": "Synthetic learning assignment: apply SQL, PostgreSQL, Data Modeling to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -3673,7 +3673,7 @@
   },
   {
     "job_title": "Database Developer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Data Engineering",
     "job_description": "Synthetic learning assignment: apply SQL, PostgreSQL, Data Modeling to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -3700,7 +3700,7 @@
   },
   {
     "job_title": "Database Developer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Data Engineering",
     "job_description": "Synthetic learning assignment: apply SQL, PostgreSQL, Data Modeling to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -3727,7 +3727,7 @@
   },
   {
     "job_title": "Business Analyst Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Business Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, SQL, Business Analysis to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -3754,7 +3754,7 @@
   },
   {
     "job_title": "Business Analyst Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Business Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, SQL, Business Analysis to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -3781,7 +3781,7 @@
   },
   {
     "job_title": "Business Analyst Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Business Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, SQL, Business Analysis to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -3808,7 +3808,7 @@
   },
   {
     "job_title": "Business Analyst Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Business Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, SQL, Business Analysis to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -3835,7 +3835,7 @@
   },
   {
     "job_title": "Business Analyst Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Business Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, SQL, Business Analysis to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -3862,7 +3862,7 @@
   },
   {
     "job_title": "Business Analyst Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Business Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, SQL, Business Analysis to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -3889,7 +3889,7 @@
   },
   {
     "job_title": "Operations Analyst Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Business Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, Statistics, Process Mapping to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -3916,7 +3916,7 @@
   },
   {
     "job_title": "Operations Analyst Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Business Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, Statistics, Process Mapping to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -3943,7 +3943,7 @@
   },
   {
     "job_title": "Operations Analyst Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Business Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, Statistics, Process Mapping to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -3970,7 +3970,7 @@
   },
   {
     "job_title": "Operations Analyst Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Business Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, Statistics, Process Mapping to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -3997,7 +3997,7 @@
   },
   {
     "job_title": "Operations Analyst Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Business Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, Statistics, Process Mapping to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -4024,7 +4024,7 @@
   },
   {
     "job_title": "Operations Analyst Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Business Analytics",
     "job_description": "Synthetic learning assignment: apply Excel, Statistics, Process Mapping to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -4051,7 +4051,7 @@
   },
   {
     "job_title": "Product Analyst Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Product",
     "job_description": "Synthetic learning assignment: apply Product Analytics, Excel, Communication to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -4078,7 +4078,7 @@
   },
   {
     "job_title": "Product Analyst Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Product",
     "job_description": "Synthetic learning assignment: apply Product Analytics, Excel, Communication to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -4105,7 +4105,7 @@
   },
   {
     "job_title": "Product Analyst Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Product",
     "job_description": "Synthetic learning assignment: apply Product Analytics, Excel, Communication to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -4132,7 +4132,7 @@
   },
   {
     "job_title": "Product Analyst Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Product",
     "job_description": "Synthetic learning assignment: apply Product Analytics, Excel, Communication to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -4159,7 +4159,7 @@
   },
   {
     "job_title": "Product Analyst Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Product",
     "job_description": "Synthetic learning assignment: apply Product Analytics, Excel, Communication to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -4186,7 +4186,7 @@
   },
   {
     "job_title": "Product Analyst Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Product",
     "job_description": "Synthetic learning assignment: apply Product Analytics, Excel, Communication to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -4213,7 +4213,7 @@
   },
   {
     "job_title": "UX Researcher Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Design",
     "job_description": "Synthetic learning assignment: apply User Research, Figma, Prototyping to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -4240,7 +4240,7 @@
   },
   {
     "job_title": "UX Researcher Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Design",
     "job_description": "Synthetic learning assignment: apply User Research, Figma, Prototyping to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -4267,7 +4267,7 @@
   },
   {
     "job_title": "UX Researcher Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Design",
     "job_description": "Synthetic learning assignment: apply User Research, Figma, Prototyping to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -4294,7 +4294,7 @@
   },
   {
     "job_title": "UX Researcher Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Design",
     "job_description": "Synthetic learning assignment: apply User Research, Figma, Prototyping to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -4321,7 +4321,7 @@
   },
   {
     "job_title": "UX Researcher Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Design",
     "job_description": "Synthetic learning assignment: apply User Research, Figma, Prototyping to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -4348,7 +4348,7 @@
   },
   {
     "job_title": "UX Researcher Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Design",
     "job_description": "Synthetic learning assignment: apply User Research, Figma, Prototyping to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -4375,7 +4375,7 @@
   },
   {
     "job_title": "QA Engineer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "QA",
     "job_description": "Synthetic learning assignment: apply Software Testing, Test Cases, Git to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -4402,7 +4402,7 @@
   },
   {
     "job_title": "QA Engineer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "QA",
     "job_description": "Synthetic learning assignment: apply Software Testing, Test Cases, Git to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -4429,7 +4429,7 @@
   },
   {
     "job_title": "QA Engineer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "QA",
     "job_description": "Synthetic learning assignment: apply Software Testing, Test Cases, Git to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -4456,7 +4456,7 @@
   },
   {
     "job_title": "QA Engineer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "QA",
     "job_description": "Synthetic learning assignment: apply Software Testing, Test Cases, Git to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -4483,7 +4483,7 @@
   },
   {
     "job_title": "QA Engineer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "QA",
     "job_description": "Synthetic learning assignment: apply Software Testing, Test Cases, Git to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -4510,7 +4510,7 @@
   },
   {
     "job_title": "QA Engineer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "QA",
     "job_description": "Synthetic learning assignment: apply Software Testing, Test Cases, Git to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -4537,7 +4537,7 @@
   },
   {
     "job_title": "Digital Marketing Analyst Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Marketing",
     "job_description": "Synthetic learning assignment: apply SEO, Excel, Google Analytics to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -4564,7 +4564,7 @@
   },
   {
     "job_title": "Digital Marketing Analyst Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Marketing",
     "job_description": "Synthetic learning assignment: apply SEO, Excel, Google Analytics to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -4591,7 +4591,7 @@
   },
   {
     "job_title": "Digital Marketing Analyst Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Marketing",
     "job_description": "Synthetic learning assignment: apply SEO, Excel, Google Analytics to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -4618,7 +4618,7 @@
   },
   {
     "job_title": "Digital Marketing Analyst Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Marketing",
     "job_description": "Synthetic learning assignment: apply SEO, Excel, Google Analytics to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -4645,7 +4645,7 @@
   },
   {
     "job_title": "Digital Marketing Analyst Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Marketing",
     "job_description": "Synthetic learning assignment: apply SEO, Excel, Google Analytics to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -4672,7 +4672,7 @@
   },
   {
     "job_title": "Digital Marketing Analyst Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Marketing",
     "job_description": "Synthetic learning assignment: apply SEO, Excel, Google Analytics to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [
@@ -4699,7 +4699,7 @@
   },
   {
     "job_title": "Junior Software Developer Intern \u2014 Education",
-    "company": "CareerPilot fictional Education lab",
+    "company": "CareerAssistant-AI fictional Education lab",
     "domain": "Software",
     "job_description": "Synthetic learning assignment: apply Programming, Git, Problem Solving to student attendance and course engagement. Work with a mentor to define scope, implement and test a solution, and present findings. Produce a reproducible prototype for a learning team.",
     "responsibilities": [
@@ -4726,7 +4726,7 @@
   },
   {
     "job_title": "Junior Software Developer Intern \u2014 Retail",
-    "company": "CareerPilot fictional Retail lab",
+    "company": "CareerAssistant-AI fictional Retail lab",
     "domain": "Software",
     "job_description": "Synthetic learning assignment: apply Programming, Git, Problem Solving to catalog and inventory operations. Work with a mentor to define scope, implement and test a solution, and present findings. Validate outputs against sample inventory records.",
     "responsibilities": [
@@ -4753,7 +4753,7 @@
   },
   {
     "job_title": "Junior Software Developer Intern \u2014 Healthcare Operations",
-    "company": "CareerPilot fictional Healthcare Operations lab",
+    "company": "CareerAssistant-AI fictional Healthcare Operations lab",
     "domain": "Software",
     "job_description": "Synthetic learning assignment: apply Programming, Git, Problem Solving to appointment scheduling and nonclinical workflows. Work with a mentor to define scope, implement and test a solution, and present findings. Document data privacy and validation checks.",
     "responsibilities": [
@@ -4780,7 +4780,7 @@
   },
   {
     "job_title": "Junior Software Developer Intern \u2014 Sustainability",
-    "company": "CareerPilot fictional Sustainability lab",
+    "company": "CareerAssistant-AI fictional Sustainability lab",
     "domain": "Software",
     "job_description": "Synthetic learning assignment: apply Programming, Git, Problem Solving to resource consumption and waste reduction. Work with a mentor to define scope, implement and test a solution, and present findings. Measure baseline and improvement indicators.",
     "responsibilities": [
@@ -4807,7 +4807,7 @@
   },
   {
     "job_title": "Junior Software Developer Intern \u2014 Logistics",
-    "company": "CareerPilot fictional Logistics lab",
+    "company": "CareerAssistant-AI fictional Logistics lab",
     "domain": "Software",
     "job_description": "Synthetic learning assignment: apply Programming, Git, Problem Solving to shipment tracking and service reliability. Work with a mentor to define scope, implement and test a solution, and present findings. Test edge cases involving delayed or incomplete records.",
     "responsibilities": [
@@ -4834,7 +4834,7 @@
   },
   {
     "job_title": "Junior Software Developer Intern \u2014 Finance Operations",
-    "company": "CareerPilot fictional Finance Operations lab",
+    "company": "CareerAssistant-AI fictional Finance Operations lab",
     "domain": "Software",
     "job_description": "Synthetic learning assignment: apply Programming, Git, Problem Solving to invoice processing and expense reconciliation. Work with a mentor to define scope, implement and test a solution, and present findings. Build checks for inconsistent transaction records.",
     "responsibilities": [

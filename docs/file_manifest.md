@@ -62,7 +62,7 @@
 ./scripts/import_historical.py
 ./scripts/seed_database.py
 ./scripts/verify_project.py
-./setup_careerpilot.py
+./setup_careerassistant.py
 ./setup_windows.cmd
 ./start_backend.cmd
 ./start_frontend.cmd

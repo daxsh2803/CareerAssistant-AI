@@ -1,4 +1,4 @@
-# CareerPilot AI — checkpoint state
+# CareerAssistant-AI — checkpoint state
 
 Checkpoint 02: original Milestone 1 preserved, additive backend and React/TypeScript migration authored, synthetic fixture and keyword benchmark executed. This is not the complete final project.
 
@@ -8,7 +8,7 @@ The 22-entry source ZIP contained Streamlit app, SQLite helper, parser, Groq RES
 
 ## Implementation choices
 
-- FastAPI modular core, sqlite3 additive schema rather than ORM/Alembic; same `data/careerpilot.db` and `uploads/` paths.
+- FastAPI modular core, sqlite3 additive schema rather than ORM/Alembic; same `data/careerassistant.db` and `uploads/` paths.
 - Custom CSS/React components and Leaflet; no Tailwind, shadcn, React Router or paid APIs. Simple state-based navigation.
 - CPU MiniLM + NumPy exact index rather than Chroma/FAISS. BM25 + parent RRF. Index fingerprint guards stale corpus.
 - Role-specific synthetic scenarios because runtime collection blocked; no real vacancies falsely presented.

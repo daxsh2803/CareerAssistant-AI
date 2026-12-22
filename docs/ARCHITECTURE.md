@@ -1,4 +1,4 @@
-# CareerPilot AI — System architecture (checkpoint 02)
+# CareerAssistant-AI — System architecture (checkpoint 02)
 
 ## Components and runtime boundaries
 

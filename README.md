@@ -22,7 +22,7 @@ See [progress tracker](docs/progress_tracker.md), [traceability](docs/milestone_
 
 ## Quick start — Windows + VS Code
 
-1. Extract this ZIP into a NEW folder. Keep the original repository as a backup. Open the extracted `careerpilot-main` folder in VS Code (the folder containing `README.md`). Use **Command Prompt** terminal.
+1. Extract this ZIP into a NEW folder. Keep the original repository as a backup. Open the extracted `CareerAssistant-AI` folder in VS Code (the folder containing `README.md`). Use **Command Prompt** terminal.
 2. Install Python 3.11 and Node.js 22 LTS (compatible Node 20 also suitable). Ensure the `py` launcher and `npm` commands work. Run:
 
 ```cmd
@@ -66,11 +66,11 @@ Open http://127.0.0.1:5173 in your browser. API documentation: http://127.0.0.1:
 
 ### Preserve existing local data
 
-The uploaded original archive had no database or personal resumes. If your local original repository contains `data/careerpilot.db` and `uploads/`, stop both apps, back them up, then copy those files/directories to the same relative locations in the extracted checkpoint. Starting the backend adds columns and tables to the existing schema without deleting candidate/resume rows. New match sessions are versioned. Do not edit the same database with the legacy Streamlit app and the new backend simultaneously: legacy writes don't increment the new profile version. Older resumes without stored extraction must be uploaded again for review/activation.
+The uploaded original archive had no database or personal resumes. If your local original repository contains `data/careerassistant.db` and `uploads/`, stop both apps, back them up, then copy those files/directories to the same relative locations in the extracted checkpoint. Starting the backend adds columns and tables to the existing schema without deleting candidate/resume rows. New match sessions are versioned. Do not edit the same database with the legacy Streamlit app and the new backend simultaneously: legacy writes don't increment the new profile version. Older resumes without stored extraction must be uploaded again for review/activation.
 
 ### Legacy app fallback
 
-The original `app.py`, database, parser and original setup file remain. To run original Milestone 1 independently: `.venv\Scripts\python.exe -m streamlit run app.py`. Do not execute `setup_careerpilot.py` on this checkpoint; it is retained only as original source and may overwrite files. Original Groq extraction now has configurable model and bounded retries.
+The original `app.py`, database, parser and original setup file remain. To run original Milestone 1 independently: `.venv\Scripts\python.exe -m streamlit run app.py`. Do not execute `setup_careerassistant.py` on this checkpoint; it is retained only as original source and may overwrite files. Original Groq extraction now has configurable model and bounded retries.
 
 ## Architecture
 
@@ -118,12 +118,12 @@ The included evaluation labels are heuristic role-based judgments over the synth
 Use your existing repository's actual Git remote; no remote was provided or modified. Safest: create a branch in the existing Git clone, copy the checkpoint source into it while preserving `.git` and runtime data, inspect changes, then:
 
 ```cmd
-git checkout -b careerpilot-integrated-checkpoint
+git checkout -b careerassistant-integrated-checkpoint
 git status
 git add .
 git diff --cached --stat
 git commit -m "Add integrated CareerAssistant-AI development checkpoint"
-git push -u origin careerpilot-integrated-checkpoint
+git push -u origin careerassistant-integrated-checkpoint
 ```
 
 Before committing, inspect staged files for `.env`, local databases, real resumes, caches, and unauthorized third-party job descriptions. Do not publish private or permission-unreviewed material. No GitHub push was performed here.

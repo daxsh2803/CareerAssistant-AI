@@ -12,7 +12,7 @@ status tracking. M1 implements the candidate understanding foundation only.
 A RAG system ingests trusted job descriptions, cleans and chunks documents,
 creates embeddings, stores them in a vector database, retrieves relevant chunks
 for a user query, and supplies those chunks with provenance to an LLM.
-For CareerPilot, job requirements retrieved from the knowledge base would inform
+For CareerAssistant-AI, job requirements retrieved from the knowledge base would inform
 matching and skill-gap agents. RAG can improve grounding but does not guarantee
 correctness. Future stack: ChromaDB, embedding model, retrieval filters, citations.
 

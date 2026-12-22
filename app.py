@@ -1,4 +1,4 @@
-"""CareerPilot — refined Streamlit interface. Drop-in replacement for app.py."""
+"""CareerAssistant-AI — refined Streamlit interface. Drop-in replacement for app.py."""
 import json
 import sqlite3
 from pathlib import Path
@@ -10,7 +10,7 @@ from database import (create_tables, create_candidate, candidates, candidate,
 from resume_parser import extract_text, store_file
 from llm_extractor import extract_profile, MODEL
 
-st.set_page_config(page_title="CareerPilot | Student workspace", page_icon="📄", layout="wide", initial_sidebar_state="expanded")
+st.set_page_config(page_title="CareerAssistant-AI | Student workspace", page_icon="📄", layout="wide", initial_sidebar_state="expanded")
 create_tables()
 
 st.markdown("""
@@ -146,7 +146,7 @@ h3 {font-weight:700!important;font-size:1.06rem!important;}
 
 NAV = ["Overview", "Create profile", "Student profiles", "Resume upload", "AI extraction", "Architecture & research"]
 st.sidebar.markdown('<div class="cp-eyebrow">STUDENT WORKSPACE</div>',unsafe_allow_html=True)
-st.sidebar.markdown('## CareerPilot')
+st.sidebar.markdown('## CareerAssistant-AI')
 st.sidebar.caption('Student career workspace')
 st.sidebar.divider()
 page = st.sidebar.radio("WORKSPACE", NAV, label_visibility="collapsed")
@@ -272,7 +272,7 @@ elif page == "Student profiles":
             st.caption("No resumes uploaded for this student yet.")
 
 elif page == "Resume upload":
-    heading("03 / DOCUMENTS","Upload a resume","Store a resume and its metadata securely in your local CareerPilot workspace.")
+    heading("03 / DOCUMENTS","Upload a resume","Store a resume and its metadata securely in your local CareerAssistant-AI workspace.")
     cid=select_candidate()
     if cid is not None:
         uploaded=st.file_uploader("Choose a resume",type=['pdf','docx','txt'],help="PDF, DOCX or TXT · Maximum 5 MB")

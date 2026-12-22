@@ -2,7 +2,7 @@ import json
 import sqlite3
 from pathlib import Path
 
-DB = Path(__file__).resolve().parent / "data" / "careerpilot.db"
+DB = Path(__file__).resolve().parent / "data" / "careerassistant.db"
 
 def connect():
     DB.parent.mkdir(parents=True, exist_ok=True)
