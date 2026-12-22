@@ -2,9 +2,9 @@
 
 Start with [Final project report](docs/FINAL_PROJECT_REPORT.md) and [Final demo / acceptance checklist](docs/FINAL_DEMO.md). Existing tracker extended; run `build_index.cmd` again. Run `python -m evaluation.milestone4_benchmark` for local keyword latency. 31 backend tests passed; live Groq, semantic/hybrid and frontend verification remain pending.
 
-# CareerPilot AI — Integrated development checkpoint 02
+# CareerAssistant-AI — Integrated development checkpoint 02
 
-CareerPilot is a local academic career-assistance workspace. This checkpoint extends the original working Streamlit milestone without removing it. The new workspace uses React + TypeScript and FastAPI; both share the legacy SQLite candidate and resume database. **This is a partial, not final academic submission.**
+CareerAssistant-AI is a local academic career-assistance workspace. This checkpoint extends the original working Streamlit milestone without removing it. The new workspace uses React + TypeScript and FastAPI; both share the legacy SQLite candidate and resume database. **This is a partial, not final academic submission.**
 
 ## Status at delivery
 
@@ -122,7 +122,7 @@ git checkout -b careerpilot-integrated-checkpoint
 git status
 git add .
 git diff --cached --stat
-git commit -m "Add integrated CareerPilot development checkpoint"
+git commit -m "Add integrated CareerAssistant-AI development checkpoint"
 git push -u origin careerpilot-integrated-checkpoint
 ```
 
