@@ -16,8 +16,6 @@ services:
         value: "3.11.11"
       - key: NODE_VERSION
         value: "22"
-      - key: AUTO_SEED_DEMO
-        value: "true"
       - key: EMBEDDING_MODEL
         value: sentence-transformers/all-MiniLM-L6-v2
       - key: GROQ_MODEL

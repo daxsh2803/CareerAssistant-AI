@@ -39,18 +39,6 @@ def init():
   c.execute('CREATE TABLE IF NOT EXISTS interview_practice(id TEXT PRIMARY KEY,candidate_id INTEGER NOT NULL REFERENCES candidates(id),job_id TEXT NOT NULL,profile_version INTEGER NOT NULL,questions TEXT NOT NULL,answers TEXT NOT NULL)')
   c.execute('CREATE INDEX IF NOT EXISTS application_candidate_status ON applications(candidate_id,status)')
   c.execute('DELETE FROM jobs'); c.executemany('INSERT INTO jobs VALUES(?,?)',[(j['job_id'],json.dumps(j)) for j in load_jobs()])
-  if os.getenv('AUTO_SEED_DEMO','').strip().lower() in ('1','true','yes') and not c.execute('SELECT 1 FROM candidates LIMIT 1').fetchone():
-   c.execute("""INSERT INTO candidates(full_name,email,phone,location,summary,skills,education,experience,projects,certifications,preferences,version)
-    VALUES(?,?,?,?,?,?,?,?,?,?,?,1)""",(
-    'Aarav Mehta','aarav.mehta@demo.careerassistant.local','+91-90000-00000','Bengaluru, India',
-    'Final-year CS student focused on Python, SQL, and applied machine learning internships.',
-    json.dumps(['python','sql','pandas','scikit-learn','git','docker','react','javascript']),
-    json.dumps([{'degree':'B.Tech Computer Science','institution':'Demo Institute of Technology','year':'2026','grade':'8.6/10'}]),
-    json.dumps([{'role':'Data Science Intern','organization':'Campus Analytics Lab','duration':'3 months','description':'Built automated attendance reporting notebooks in Python and SQL.'}]),
-    json.dumps([{'name':'Student Placement Predictor','technologies':['python','scikit-learn','pandas','sql'],'description':'Trained and evaluated classification baselines on anonymized cohort records.'}]),
-    json.dumps(['Google Data Analytics Foundations']),
-    json.dumps({'domains':['Data Analytics','Machine Learning','Software Development'],'roles':['Data Analyst Intern','ML Intern'],'locations':['Bengaluru','Remote'],'work_modes':['Remote','Hybrid']})
-   ))
 @asynccontextmanager
 async def lifespan(app):
  init(); yield
