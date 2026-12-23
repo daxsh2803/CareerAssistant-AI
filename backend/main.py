@@ -6,6 +6,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI,HTTPException,UploadFile,File
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel,Field,field_validator
 import database as db
 from resume_parser import extract_text,store_file,MAX_BYTES
@@ -38,11 +39,24 @@ def init():
   c.execute('CREATE TABLE IF NOT EXISTS interview_practice(id TEXT PRIMARY KEY,candidate_id INTEGER NOT NULL REFERENCES candidates(id),job_id TEXT NOT NULL,profile_version INTEGER NOT NULL,questions TEXT NOT NULL,answers TEXT NOT NULL)')
   c.execute('CREATE INDEX IF NOT EXISTS application_candidate_status ON applications(candidate_id,status)')
   c.execute('DELETE FROM jobs'); c.executemany('INSERT INTO jobs VALUES(?,?)',[(j['job_id'],json.dumps(j)) for j in load_jobs()])
+  if os.getenv('AUTO_SEED_DEMO','').strip().lower() in ('1','true','yes') and not c.execute('SELECT 1 FROM candidates LIMIT 1').fetchone():
+   c.execute("""INSERT INTO candidates(full_name,email,phone,location,summary,skills,education,experience,projects,certifications,preferences,version)
+    VALUES(?,?,?,?,?,?,?,?,?,?,?,1)""",(
+    'Aarav Mehta','aarav.mehta@demo.careerassistant.local','+91-90000-00000','Bengaluru, India',
+    'Final-year CS student focused on Python, SQL, and applied machine learning internships.',
+    json.dumps(['python','sql','pandas','scikit-learn','git','docker','react','javascript']),
+    json.dumps([{'degree':'B.Tech Computer Science','institution':'Demo Institute of Technology','year':'2026','grade':'8.6/10'}]),
+    json.dumps([{'role':'Data Science Intern','organization':'Campus Analytics Lab','duration':'3 months','description':'Built automated attendance reporting notebooks in Python and SQL.'}]),
+    json.dumps([{'name':'Student Placement Predictor','technologies':['python','scikit-learn','pandas','sql'],'description':'Trained and evaluated classification baselines on anonymized cohort records.'}]),
+    json.dumps(['Google Data Analytics Foundations']),
+    json.dumps({'domains':['Data Analytics','Machine Learning','Software Development'],'roles':['Data Analyst Intern','ML Intern'],'locations':['Bengaluru','Remote'],'work_modes':['Remote','Hybrid']})
+   ))
 @asynccontextmanager
 async def lifespan(app):
  init(); yield
 app=FastAPI(title='CareerAssistant-AI',lifespan=lifespan)
-app.add_middleware(CORSMiddleware,allow_origins=['http://localhost:5173','http://127.0.0.1:5173'],allow_methods=['GET','POST','PATCH','DELETE'],allow_headers=['Content-Type'])
+_cors=[o.strip() for o in os.getenv('CORS_ORIGINS','http://localhost:5173,http://127.0.0.1:5173').split(',') if o.strip()]
+app.add_middleware(CORSMiddleware,allow_origins=_cors,allow_methods=['GET','POST','PATCH','DELETE'],allow_headers=['Content-Type'])
 def profile(cid):
  p=db.candidate(cid)
  if not p: raise HTTPException(404,'Candidate not found')
@@ -417,3 +431,18 @@ def latest_practice(cid:int,jid:str):
  p=profile(cid);job(jid)
  found=rows('SELECT * FROM interview_practice WHERE candidate_id=? AND job_id=? AND profile_version=? ORDER BY rowid DESC LIMIT 1',(cid,jid,p['version']))
  return practice_state(found[0]) if found else None
+
+_DIST=ROOT/'frontend/dist'
+if (_DIST/'assets').is_dir():
+ app.mount('/assets',StaticFiles(directory=_DIST/'assets'),name='assets')
+@app.get('/{full_path:path}')
+def serve_spa(full_path:str):
+ if full_path.startswith('api/') or full_path=='api':
+  raise HTTPException(404,'Not found')
+ candidate_file=(_DIST/full_path).resolve()
+ if full_path and candidate_file.is_relative_to(_DIST.resolve()) and candidate_file.is_file():
+  return FileResponse(candidate_file)
+ index_file=_DIST/'index.html'
+ if index_file.is_file():
+  return FileResponse(index_file)
+ raise HTTPException(404,'Frontend build not found. Run npm run build in frontend/.')

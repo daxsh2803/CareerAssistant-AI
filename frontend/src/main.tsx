@@ -5,7 +5,7 @@ import ProfileEditor from './ProfileEditor';
 import CareerStudio from './CareerStudio';
 import Tracker from './Tracker';
 import L from 'leaflet'; import './style.css';
-const BASE = 'http://127.0.0.1:8000';
+const BASE = import.meta.env.VITE_API_BASE ?? '';
 type Obj = Record<string, any>; type Job = Obj; type Match = Obj;
 async function api(path: string, method = 'GET', body?: any) { const r = await fetch(BASE + '/api' + path, { method, headers: body instanceof FormData ? {} : { 'Content-Type': 'application/json' }, body: body instanceof FormData ? body : body === undefined ? undefined : JSON.stringify(body) }); const v = await r.json(); if (!r.ok) throw Error(typeof v.detail === 'string' ? v.detail : JSON.stringify(v.detail)); return v; }
 const nav = [{ group: 'Workspace', items: [['Overview', LayoutDashboard], ['My Profile', UserRound], ['Resume & Portfolio', FileText]] }, { group: 'Opportunities', items: [['Discover Internships', Search], ['AI Recommendations', Sparkles], ['Saved Opportunities', Bookmark]] }, { group: 'My journey', items: [['Application Tracker', Kanban], ['Deadlines & Calendar', CalendarDays]] }, { group: 'AI Career Studio', items: [['Skill Gap Analysis', Target], ['Application Customization', FileText], ['Interview Preparation', Briefcase], ['Career Assistant', Sparkles]] }, { group: 'Preferences', items: [['Settings', Settings]] }] as const;
